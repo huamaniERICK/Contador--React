@@ -1,0 +1,16 @@
+.contador{
+    display: flex;
+    justify-content: center;
+    gap: 1.5em;
+    /*agrega mas estilos a los botones*/
+}
+button{
+    font-size: 1.5rem;
+    padding: 0.5rem 1rem;
+    border: 5px solid #00ffff;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff6a00 0%, #ee0979 100%);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
